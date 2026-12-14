@@ -77,3 +77,12 @@ We used AI tools in this project. For every important use we record the prompt, 
 * **What the AI gave:** The notebook `05_ethics.ipynb`: per-country metrics (F1, FPR, predicted cancel rate) for the five largest countries, the same model trained without `Country`, k-anonymity on ten quasi-identifiers with two generalisation levels, suppression counts for k = 5, the effect of generalisation on F1 / ROC-AUC, and a KVKK section.
 * **What we changed:** <!-- fill in -->
 * **How we checked:** <!-- e.g. the overall F1 at the start equals 03_model; we counted one unique booking by hand with df.groupby(QI).size() -->
+
+## 9. Comments for 05_ethics and documentation files
+
+* **Tool:** Claude
+* **Date:** 2026-12-14
+* **Prompt (summary):** We sent `ethics_results.md` and asked what to write in the comment section; then asked for the threat map, datasheet and model card (no templates were available, so standard formats were used).
+* **What the AI gave:** A draft comment for 05_ethics (fairness, effect of removing Country, k-anonymity), `docs/threat_map.md`, `docs/datasheet.md` (based on Gebru et al.) and `docs/model_card.md` (based on Mitchell et al.) filled with our results.
+* **What we changed:** <!-- fill in -->
+* **How we checked:** We compared every number in the model card with our notebook outputs and `docs/ethics_results.md`. <!-- add more -->
