@@ -39,3 +39,14 @@ We used AI tools in this project. For every important use we record the prompt, 
 * **What the AI gave:** The notebook `02_transform.ipynb`: stacking H1 and H2, stripping spaces, placeholders to NaN (`Undefined` in `Meal` mapped to `SC` as defined in the paper), type conversion, duplicate and invalid-row removal, the curated table without leaking columns, six data checks and the row-count table.
 * **What we changed:** <!-- fill in -->
 * **How we checked:** <!-- e.g. we compared the row-count table with the profile, checked the paper's definition of Meal = Undefined/SC, and looked at the removed rows with df[guests == 0] -->
+
+**Update (same day):** our own data check `assert not cur.duplicated().any()` failed on the real data. Rows that differed only in dropped columns (e.g. the agent ID) became identical in the curated table. We asked Claude about the error; it added a step that removes these rows too and logs them in the row-count table.
+
+## 5. Notebook 03_model.ipynb
+
+* **Tool:** Claude
+* **Date:** 2026-12-14
+* **Prompt (summary):** "Now Task 3, the model."
+* **What the AI gave:** The notebook `03_model.ipynb`: stratified train/test split before any fitting, preprocessing inside a scikit-learn Pipeline (median imputation, one-hot encoding with rare categories grouped), a most-frequent baseline and a random forest, metrics (accuracy, precision, recall, F1, ROC-AUC), confusion matrices, a train/test gap check and a short demonstration of target leakage with `ReservationStatus`.
+* **What we changed:** <!-- fill in -->
+* **How we checked:** <!-- e.g. the baseline's ROC-AUC is exactly 0.5 and its recall is 0, as expected; the leakage demo gives F1 ≈ 1.0 with ReservationStatus -->
