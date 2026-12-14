@@ -30,3 +30,12 @@ We used AI tools in this project. For every important use we record the prompt, 
 * **What the AI gave:** The repository structure, README and the notebook `01_extract.ipynb` (copy with SHA-256 check, load as text, profile function).
 * **What we changed:** <!-- fill in -->
 * **How we checked:** We ran the notebook on the real files, compared the row counts with the paper (40,060 and 79,330) and opened a few raw rows to confirm the placeholder values the profile reported.
+
+## 4. Notebook 02_transform.ipynb
+
+* **Tool:** Claude
+* **Date:** 2026-12-14
+* **Prompt (summary):** We sent the profile tables from `01_extract` and asked for the cleaning notebook (Task 2).
+* **What the AI gave:** The notebook `02_transform.ipynb`: stacking H1 and H2, stripping spaces, placeholders to NaN (`Undefined` in `Meal` mapped to `SC` as defined in the paper), type conversion, duplicate and invalid-row removal, the curated table without leaking columns, six data checks and the row-count table.
+* **What we changed:** <!-- fill in -->
+* **How we checked:** <!-- e.g. we compared the row-count table with the profile, checked the paper's definition of Meal = Undefined/SC, and looked at the removed rows with df[guests == 0] -->
