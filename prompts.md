@@ -1,0 +1,32 @@
+# AI use log
+
+We used AI tools in this project. For every important use we record the prompt, what the AI gave us, what we changed and how we checked it.
+
+---
+
+## 1. Understanding the assignment and choosing a dataset
+
+* **Tool:** Claude
+* **Date:** 2026-12-01
+* **Prompt (summary, originally in Turkish):** "Explain in detail what this project asks from us." Then: "Other groups chose these datasets, what could we choose?"
+* **What the AI gave:** A summary of the handout and three dataset suggestions (Hotel Booking Demand, Default of Credit Card Clients, Bank Marketing) with licence and size information.
+* **What we changed:** <!-- fill in -->
+* **How we checked:** We opened the dataset's article (DOI 10.1016/j.dib.2018.11.126) and confirmed the licence (CC BY 4.0), the number of rows and the columns ourselves.
+
+## 2. Model plan and data leakage
+
+* **Tool:** Claude
+* **Date:** 2026-12-01
+* **Prompt (summary):** "How do we build the model, does it fit this dataset?"
+* **What the AI gave:** A plan for Task 3 and a warning that `ReservationStatus`, `ReservationStatusDate` and `AssignedRoomType` leak the target.
+* **What we changed:** <!-- fill in -->
+* **How we checked:** <!-- e.g. we trained once with and once without these columns and compared the scores -->
+
+## 3. Notebook 01_extract.ipynb
+
+* **Tool:** Claude
+* **Date:** 2026-12-14
+* **Prompt (summary):** "Let's finish the project step by step." (Task 1)
+* **What the AI gave:** The repository structure, README and the notebook `01_extract.ipynb` (copy with SHA-256 check, load as text, profile function).
+* **What we changed:** <!-- fill in -->
+* **How we checked:** We ran the notebook on the real files, compared the row counts with the paper (40,060 and 79,330) and opened a few raw rows to confirm the placeholder values the profile reported.
