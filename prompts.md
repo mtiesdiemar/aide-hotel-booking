@@ -59,3 +59,21 @@ We used AI tools in this project. For every important use we record the prompt, 
 * **What the AI gave:** The notebook `04_explain.ipynb`: the same model rebuilt with the same seed, permutation importance on the original columns (F1 drop), a SHAP summary plot, and SHAP waterfall plots for three test bookings (correct cancelled, correct not cancelled, one false alarm). It also gave the list of limitations of these methods.
 * **What we changed:** <!-- fill in -->
 * **How we checked:** The rebuilt model gives the same test F1 as in 03_model. The notebook checks that base value + sum of SHAP values equals the model's predicted probability for each of the three bookings. <!-- add your own checks -->
+
+## 7. Interpreting the SHAP results (Task 4 comment)
+
+* **Tool:** Claude
+* **Date:** 2026-12-14
+* **Prompt (summary):** We sent our permutation importance, SHAP summary and the three waterfall plots and asked what a waterfall plot is and how to read ours.
+* **What the AI gave:** An explanation of waterfall plots, an interpretation of our three cases, the note that the base value is 0.5 because of `class_weight="balanced"`, and a draft of the comment section in 04_explain.
+* **What we changed:** <!-- fill in -->
+* **How we checked:** <!-- e.g. df.groupby("DepositType")["IsCanceled"].mean() to confirm that most non-refundable bookings were cancelled -->
+
+## 8. Notebook 05_ethics.ipynb
+
+* **Tool:** Claude
+* **Date:** 2026-12-14
+* **Prompt (summary):** "Now Task 5."
+* **What the AI gave:** The notebook `05_ethics.ipynb`: per-country metrics (F1, FPR, predicted cancel rate) for the five largest countries, the same model trained without `Country`, k-anonymity on ten quasi-identifiers with two generalisation levels, suppression counts for k = 5, the effect of generalisation on F1 / ROC-AUC, and a KVKK section.
+* **What we changed:** <!-- fill in -->
+* **How we checked:** <!-- e.g. the overall F1 at the start equals 03_model; we counted one unique booking by hand with df.groupby(QI).size() -->
