@@ -5,7 +5,7 @@ Format based on *Model Cards for Model Reporting* (Mitchell et al., 2019).
 ## Model details
 * **Type:** random forest classifier (scikit-learn), 200 trees, `max_depth=20`, `min_samples_leaf=5`, `class_weight="balanced"`, `random_state=42`.
 * **Preprocessing (inside the pipeline):** median imputation for numbers; most-frequent imputation and one-hot encoding for categories (categories with fewer than 50 training rows grouped together).
-* **Developed by:** <!-- names --> for AIDE2107, Istanbul University, December 2026. Code: `notebooks/03_model.ipynb`.
+* **Developed by:** Muhammed Taşdemir and Selim Can Kirli for AIDE2107, Istanbul University, December 2026. Code: `notebooks/03_model.ipynb`.
 
 ## Intended use
 * **Purpose:** predict whether a hotel booking will be cancelled (`IsCanceled`), as a course project.
