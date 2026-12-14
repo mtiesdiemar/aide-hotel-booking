@@ -6,8 +6,8 @@ An end-to-end AI pipeline on the *Hotel Booking Demand* dataset: extract, clean,
 
 | Name | Student number |
 |---|---|
-| Muhammet ... | ... |
-| ... | ... |
+| Muhammed TAŞDEMİR | 5003240012 |
+| Selim Can KİRLİ | 5003240008 |
 
 ## Dataset
 
