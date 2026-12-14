@@ -50,3 +50,12 @@ We used AI tools in this project. For every important use we record the prompt, 
 * **What the AI gave:** The notebook `03_model.ipynb`: stratified train/test split before any fitting, preprocessing inside a scikit-learn Pipeline (median imputation, one-hot encoding with rare categories grouped), a most-frequent baseline and a random forest, metrics (accuracy, precision, recall, F1, ROC-AUC), confusion matrices, a train/test gap check and a short demonstration of target leakage with `ReservationStatus`.
 * **What we changed:** <!-- fill in -->
 * **How we checked:** <!-- e.g. the baseline's ROC-AUC is exactly 0.5 and its recall is 0, as expected; the leakage demo gives F1 ≈ 1.0 with ReservationStatus -->
+
+## 6. Notebook 04_explain.ipynb
+
+* **Tool:** Claude
+* **Date:** 2026-12-14
+* **Prompt (summary):** We sent our model results and asked for Task 4 (explanations).
+* **What the AI gave:** The notebook `04_explain.ipynb`: the same model rebuilt with the same seed, permutation importance on the original columns (F1 drop), a SHAP summary plot, and SHAP waterfall plots for three test bookings (correct cancelled, correct not cancelled, one false alarm). It also gave the list of limitations of these methods.
+* **What we changed:** <!-- fill in -->
+* **How we checked:** The rebuilt model gives the same test F1 as in 03_model. The notebook checks that base value + sum of SHAP values equals the model's predicted probability for each of the three bookings. <!-- add your own checks -->
